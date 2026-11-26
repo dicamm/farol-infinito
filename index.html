@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Define a codificação para exibir corretamente os acentos. -->
+    <meta charset="UTF-8">
+
+    <!-- Faz a página se adaptar à largura de celulares e tablets. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Texto que aparece na aba do navegador. -->
+    <title>Farol Infinito | Perder a visão me fez enxergar a vida</title>
+
+    <!-- Conecta este HTML ao arquivo de estilos CSS. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logo">FAROL INFINITO </div>
+
+        <nav class="menu">
+            <a href="#inicio">Início</a>
+            <a href="#livro">O livro</a>
+            <a href="#autor">O autor</a>
+            <a href="#comprar">Como comprar</a>
+            <a href="#sinopse">Sinopse</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="apresentacao" id="inicio">
+            <div class="texto-apresentacao">
+                <p class="sobretitulo">UMA HISTÓRIA REAL DE DESCOBERTAS</p>
+
+                <h1>Perder a visão me fez <span>enxergar a vida.</span></h1>
+
+                <p class="resumo">
+                    Uma jornada de questionamentos, liberdade e entendimento
+                    sobre o propósito da vida.
+                </p>
+
+                <a class="botao" href="#comprar">Conheça o livro</a>
+                
+                <button id="botao-mensagem" class="botao" type="button">Descubra uma mensagem</button>
+
+                <p id="mensagem-especial" hidden>Toda jornada pode revelar novas maneiras de enxergar a vida</p>
+
+            </div>
+
+            <div class="imagem-capa">
+                <!-- A imagem fica na pasta assets, dentro do projeto. -->
+                <img
+                    src="capa.jpg"
+                    alt="Capa do livro Farol Infinito, de Délio Policarpo de Camargos"
+                >
+            </div>
+        </section>
+
+        <section class="secao" id="livro">
+            <p class="sobretitulo">SOBRE A OBRA</p>
+            <h2>Uma nova maneira de enxergar a vida</h2>
+
+            <p>
+                Em sua autobiografia, Délio Policarpo de Camargos compartilha
+                sua trajetória desde a infância no interior de Minas Gerais
+                até os questionamentos despertados pelo diagnóstico de uma
+                doença que provocaria a perda progressiva da visão.
+            </p>
+
+            <p>
+                O que começou como dor e incerteza se transformou em uma
+                jornada de reflexão, descobertas e busca por propósito.
+            </p>
+        </section>
+
+        <section class="sobre-autor" id="autor">
+            <div class="autor-foto">
+                <img src="fotodelio.jpg" alt="Fotografia do autor Délio Policarpio de Camargos">
+            </div>
+
+            <div class="autor-texto">
+
+            <h2>Sobre o autor</h2>
+
+            <h3>Délio Policarpo de Camargos</h3>
+
+            <p>
+                Uma história de vida marcada pela busca por compreensão,
+                consciência e novos sentidos para as experiências humanas.
+            </p>
+
+            <p>
+                Em breve, conheça mais sobre
+                a trajetória do autor.
+            </p>
+
+            </div>
+
+        </section>
+
+        <section class="secao compra" id="comprar">
+            <h2>Adquira deu exemplar</h2>
+            <p>
+                Conheça a história de Farol Infinito
+                e escolha como deseja adquirir o livro.
+            </p>
+
+            <div class="botoes-compra">
+
+                <a href="" class="botao">Livro Físico </a>
+
+                <a href="" class="botao">Livro digital </a>
+
+                <a href="https://wa.me/5531997157469?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20livro%20Farol%20Infinito."
+                class="botao"
+                target="_blank"
+                rel="noopener noreferrer">
+                Falar pelo WhatsApp
+                </a>
+                
+            </div>
+            <!-- Ainda não há links de pagamento: vamos adicioná-los quando forem definidos. -->
+        </section>
+
+        <section id="contato" class="contato">
+
+            <h2>Entre em contato</h2>
+
+            <form id="formulario-contato">
+
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea name="mensagem" id="mensagem" rows="5" required></textarea>
+
+                <button type="submit" class="botao">Enviar mensagem</button>
+
+            </form>
+
+            <p id="retorno-contato" role="status"></p>
+
+        </section>
+
+        <section id="sinopse" class="sinopse">
+            <h2>A história por trás do Farol Infinito</h2>
+
+            <p>Farol Infinito
+
+                Perder a visão me fez enxergar a vida.
+                Délio Policárpio de Camargos nasceu no interior de Minas Gerais e cresceu em meio à simplicidade da vida no campo, cercado pela família e por valores que marcariam sua trajetória.
+                Ainda jovem, recebeu o diagnóstico de uma doença irreversível que causaria a perda progressiva da visão. Sem tratamento capaz de impedir seu avanço, seus planos para o futuro foram profundamente abalados.
+                Mas, em vez de aceitar o destino, ele escolheu questionar. Inconformado com respostas prontas, mergulhou em uma busca intensa para entender o sentido da vida, a origem das injustiças e as razões por trás das diferenças humanas.
+                Para ele, em um mundo criado por Deus, um ser dotado de sabedoria infinita e poder absoluto, não deveria haver sofrimento nem injustiças. Teria de haver um sentido em tudo isso.
+                O que começou como dor e incerteza se transformou em uma jornada profunda de descobertas, liberdade e entendimento sobre propósito de vida.
+                À medida que avançava, três pilares passaram a guiar sua compreensão: a lei da atração, revelando que atraímos aquilo que vibramos; os princípios da física quântica, explicando a dinâmica por trás da realidade; e a espiritualidade, trazendo sentido às experiências humanas e à própria consciência.
+                Agora, ele convida você a embarcar nessa jornada de reflexão e descobertas, conhecendo sua história e as lições que transformaram sua maneira de compreender a vida.
+                Canal Farol Infinito no YouTube
+
+                ISBN: 978-650218188-1
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Farol Infinito — Délio Policarpo de Camargos</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+# Farol Infinito — primeiro site
+
+Este é o primeiro marco do projeto: uma página estática feita com HTML e CSS.
+
+## Como abrir no Windows
+
+1. Extraia o arquivo ZIP.
+2. Abra a pasta `farol_infinito_site` no Visual Studio Code.
+3. Confira se `index.html`, `style.css` e a pasta `assets` aparecem no painel lateral.
+4. Abra `index.html` no navegador (clique com o botão direito e escolha abrir no navegador).
+5. Se instalar a extensão Live Server no VS Code, poderá clicar em `Go Live` para atualizar a página automaticamente enquanto edita.
+
+## Arquivos
+
+- `index.html`: estrutura e conteúdo.
+- `style.css`: cores, fontes, espaçamentos e adaptação para celular.
+- `assets/capa.jpg`: imagem da capa enviada para o projeto.
+
+## Próxima etapa de aprendizagem
+
+Estude no HTML: `header`, `nav`, `main`, `section`, `h1`, `p`, `a`, `img` e `footer`.
+Depois, no CSS, localize: seletores, classes, propriedades, Flexbox, Grid e a regra `@media`.
+
+## Observação
+
+Os botões e canais de venda ainda são apenas a estrutura visual. Não há checkout, pagamento ou link de WhatsApp configurado. Vamos adicionar isso depois que forem definidos preço, estoque/formato e canais oficiais.

@@ -1,0 +1,355 @@
+/* 
+   CSS controla a aparência do site.
+   As variáveis abaixo guardam as cores principais para reutilizarmos.
+*/
+:root {
+    --azul-escuro: #101d35;
+    --azul-profundo: #182943;
+    --dourado: #d5b77b;
+    --creme: #f7f3eb;
+    --texto: #263247;
+    --branco: #ffffff;
+}
+
+/* Remove margens padrão e facilita o cálculo dos tamanhos. */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--texto);
+    background: var(--creme);
+    line-height: 1.7;
+}
+
+/* Cabeçalho e navegação */
+.cabecalho {
+    background-color: #142b49;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: #d4af37;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: arial, sans-serif;
+}
+
+.menu a:hover {
+    color: #d4af37;
+}
+
+@media(max-width: 600px) {
+    .cabecalho {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+}
+
+/* Primeira seção: texto e capa lado a lado. */
+.apresentacao {
+    min-height: 590px;
+    padding: 70px 9%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 55px;
+    color: var(--branco);
+    background:
+        radial-gradient(circle at 80% 20%, #314766 0, transparent 38%),
+        linear-gradient(135deg, var(--azul-escuro), var(--azul-profundo));
+}
+
+h1 {
+    max-width: 650px;
+    margin: 0;
+    font-size: clamp(2.5rem, 5vw, 4.6rem);
+    line-height: 1.08;
+    font-weight: normal;
+}
+
+h1 span {
+    color: var(--dourado);
+    font-style: italic;
+}
+
+.resumo {
+    max-width: 520px;
+    margin: 24px 0 30px;
+    color: #e1e6ed;
+    font-size: 1.15rem;
+}
+
+.imagem-capa {
+    display: flex;
+    justify-content: center;
+}
+
+.imagem-capa img {
+    display: block;
+    width: min(100%, 340px);
+    height: auto;
+    border: 5px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.38);
+}
+
+/* Seções de conteúdo */
+.secao {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 78px 28px;
+}
+
+.secao h2 {
+    margin: 0 0 18px;
+    color: var(--azul-escuro);
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    line-height: 1.2;
+    font-weight: normal;
+}
+
+.secao p:not(.sobretitulo) {
+    font-size: 1.08rem;
+}
+
+.sobre-autor {
+    max-width: none;
+    padding-right: max(28px, calc((100% - 844px) / 2));
+    padding-left: max(28px, calc((100% - 844px) / 2));
+    background: #eee6d8;
+}
+
+.compra {
+    text-align: center;
+}
+
+.compra p:not(.sobretitulo) {
+    max-width: 650px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+footer {
+    padding: 24px;
+    color: #e1e6ed;
+    background: var(--azul-escuro);
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+}
+
+/* Em telas menores, empilha texto e capa para facilitar a leitura. */
+@media (max-width: 600px) {
+    .topo {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    .apresentacao {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .imagem-capa img {
+        width: min(78%, 300px);
+    }
+
+    .secao {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+}
+
+#livro {
+    background-color: #f7f1e6 ;
+    padding: 40px;
+}
+
+#livro h2 {
+    color: #142B49;
+    font-size: 40px;
+    text-align: center;
+}
+
+#sinopse {
+    background: #eee6d8;
+    max-width: none;
+    padding-right: max(28px, calc((100% - 844px) / 2));
+    padding-left: max(28px, calc((100% - 844px) / 2));
+    padding-top: 10px;
+    padding-bottom: 10px;
+    
+}
+
+#sinopse h2 {
+    text-align: left;
+    font-size: 40px;
+    font-style: Baskerville;
+    color: var(--azul-escuro);
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    line-height: 1.2;
+    font-weight: normal;
+}
+
+.botoes-compra {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.botao {
+    background-color: #d4af37;
+    color: #142b49;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+
+}   
+
+.botao:hover {
+    background-color: #f0d778;
+}
+
+@media (max-width: 600px) {
+    .botoes-compra {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .botao {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+        box-sizing: border-box;
+    }
+}
+
+.sobre-autor {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 30px;
+    max-width: none;
+    margin: 0 auto;
+}
+
+.autor-foto img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 15px;
+    display: block;
+    margin: 0 auto;
+}
+
+
+.autor-texto h2 {
+    color: #d4af37;
+    margin-bottom: 15px;
+
+}
+
+.autor-texto h3 {
+    color: #142b49;
+    margin-bottom: 20px;
+}
+
+.autor-texto p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+@media (max-width:600px) {
+    .sobre-autor{
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .autor-foto img {
+        max-width: 220px;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.contato {
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 30px;
+}
+
+.contato h2 {
+    text-align: center;
+    color: #d4af37;
+    margin-bottom: 30px;
+}
+
+.contato form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contato input,
+.contato textarea {
+    padding: 12px;
+    border: 1px solid #999;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: arial, sans-serif;
+}
+
+.contato textarea {
+    resize: vertical;
+}
+.contato button {
+    border:none;
+    cursor: pointer;
+}
+
+#retorno-contato {
+    text-align: center;
+    margin-top: 20px;
+}
